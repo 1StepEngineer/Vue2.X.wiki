@@ -93,3 +93,32 @@ new Vue({
   template: '<App/>'
 })
 ```
+#### 中英文切换
+``` html
+<template>
+  <div>
+    <div class="swtichBtn" @click="switchLang">
+      <i class="fa fa-language switchLangIcon"></i>
+      <a>{{$t('message.langSwitch')}}</a>
+    </div>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'langSwitch',
+  data () {
+    return {
+      
+    }
+  },
+  methods:{
+    switchLang(){
+      this.$i18n.locale = (this.$i18n.locale == 'cn')?'en':'cn'
+    }
+  },
+  mounted(){},
+  created(){}
+}
+</script>
+```
