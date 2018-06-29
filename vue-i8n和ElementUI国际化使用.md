@@ -1,5 +1,5 @@
-参考：https://segmentfault.com/a/1190000012779120#articleHeader1  （参考本篇文章已实践并详细梳理）
-ElementUI国际化链接：http://element.eleme.io/#/zh-CN/component/i18n （仅针对ElementUI组件的）
+参考：https://segmentfault.com/a/1190000012779120#articleHeader1  （参考本篇文章已实践并详细梳理） <br/>
+ElementUI国际化链接：http://element.eleme.io/#/zh-CN/component/i18n （仅针对ElementUI组件的）<br/>
 vue-i18n:https://github.com/kazupon/vue-i18n
 ### vue.js+vue-i18n+elementUI国际化
 #### 安装vue-i18n依赖
@@ -120,3 +120,4 @@ export default {
 }
 </script>
 ```
+![avatar](https://mirror198829.github.io/static/vue-i18n/switch.png)
